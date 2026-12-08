@@ -22,8 +22,8 @@ val COMPATIBILITY_ORAIMO_HEALTH = Compatibility(
     apkFileType = ApkFileType.APK,
     appIconColor = 0x24C875,
     targets = listOf(
-        // v2.0.7: method k3() removed, replaced by m3() in LaunchActivity
-        AppTarget(version = "2.0.7"),
+        // v2.0.9: method k3() removed, replaced by m3() in LaunchActivity
+        AppTarget(version = "2.0.9"),
         // future versions can be added here; the patcher will auto-detect bytecode changes
     )
 )
