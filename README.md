@@ -28,7 +28,7 @@ This patch suite converts the Oraimo Health application into a clean, dedicated,
 
 **🎯 Supported versions:**
 
-| 2.0.9 |
+| 2.1.0 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -48,7 +48,7 @@ This patch suite converts the Oraimo Health application into a clean, dedicated,
 
 | Package Name | Supported App Version |
 | :--- | :--- |
-| `com.transsion.oraimohealth` | `2.0.9` |
+| `com.transsion.oraimohealth` | `2.1.0` |
 
 ---
 
@@ -57,7 +57,7 @@ This patch suite converts the Oraimo Health application into a clean, dedicated,
 ### Using Morphe Manager (Android)
 1. Open **Morphe Manager** on your Android device.
 2. Add this repository under **Sources**: `https://github.com/benzophury/oraimo-health-morphe-patches`
-3. Select `oraimo_Health.apk` (v2.0.9).
+3. Select `oraimo_Health.apk` (v2.1.0).
 4. Verify all 4 patches are selected.
 5. Tap **Patch** and install.
 
