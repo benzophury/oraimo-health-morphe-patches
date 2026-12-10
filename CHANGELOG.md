@@ -1,3 +1,9 @@
+## [1.14.0](https://github.com/benzophury/oraimo-health-morphe-patches/compare/v1.13.0...v1.14.0) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* **launch:** resolve splash finish method dynamically in LaunchActivity.run() ([eb21dc2](https://github.com/benzophury/oraimo-health-morphe-patches/commit/eb21dc2c338ab4836d79d0065c7289dbb28160dc))
+
 ## [1.13.0](https://github.com/benzophury/oraimo-health-morphe-patches/compare/v1.12.1...v1.13.0) (2026-12-10)
 
 ### 🚀 Updated App Support
